@@ -1,0 +1,42 @@
+{
+ "source": "CLAUDE.md, docs/PROGRESS.md and data/results/models.json (documents, not a live system)",
+ "llm": {
+  "name": "Qwen 2.5 7B",
+  "runtime": "Ollama",
+  "host": "127.0.0.1:11434",
+  "status": "APPROVED",
+  "note": "Owner decision 2026-11-24. Ollama is not installed on this machine, so the model call is NOT TESTED."
+ },
+ "embedding": {
+  "status": "CANDIDATES_ONLY",
+  "library": "sentence-transformers (approved, CPU-only PyTorch)",
+  "note": "No final embedding model is approved. Two candidates were benchmarked in Stage C (preliminary).",
+  "candidates": [
+   {
+    "key": "e5",
+    "repo": "intfloat/multilingual-e5-base",
+    "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+    "size_mb": 1157
+   },
+   {
+    "key": "mpnet",
+    "repo": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+    "revision": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+    "size_mb": 1126
+   }
+  ]
+ },
+ "index": {
+  "status": "NOT_BUILT",
+  "note": "No final retrieval or chunking strategy is approved, so no final index is built."
+ },
+ "pending": [
+  "Final retrieval strategy",
+  "Final chunking strategy",
+  "Final embedding model",
+  "Product mapping of dataset labels",
+  "Independent verification of fact table and gold labels",
+  "Licence check",
+  "Sponsor lost-card instruction"
+ ]
+}
