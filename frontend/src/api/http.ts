@@ -146,7 +146,11 @@ function upload(file: File, meta: UploadMeta | undefined, onProgress?: (f: numbe
 /** Real backend. */
 export const httpApi: Api = {
   health: () => request("/api/health", undefined, 3000),
-  chat: (question) => request("/api/chat", { method: "POST", body: JSON.stringify({ question }) }),
+  chat: (question, history, sessionId) =>
+    request("/api/chat", {
+      method: "POST",
+      body: JSON.stringify({ question, ...(history && history.length ? { history } : {}), ...(sessionId ? { session_id: sessionId } : {}) }),
+    }),
   async documents() {
     const body = await request<{ documents: Raw[] }>("/api/documents");
     if (!Array.isArray(body?.documents)) throw new ApiError(404, "Unexpected /api/documents reply");

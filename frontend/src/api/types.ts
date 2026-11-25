@@ -22,13 +22,27 @@ export interface Citation {
 
 export type AnswerKind = "POLICY" | "PROCESS" | "PRODUCT_TERMS" | "ILLUSTRATE" | "HANDOFF";
 
+/** One earlier message of the same chat. Only the customer's own messages are sent. */
+export interface ChatTurn {
+  role: "user" | "assistant";
+  text: string;
+}
+
 export interface ChatResponse {
   answer: string;
+  /** The conversation this answer belongs to (echoes the request). */
+  session_id?: string | null;
   /** false = the document does not support an answer. */
   supported: boolean;
   answer_kind?: AnswerKind;
   citations: Citation[];
   refusal_reason?: string;
+  /** Backend outcome: ANSWERED, NOT_STATED, NOT_COVERED, SAFETY, REFUSED, OUT_OF_SCOPE, GUARDRAIL_BLOCKED, CITATION_BLOCKED, LLM_UNAVAILABLE, FACTS_NOT_VERIFIED. */
+  status?: string;
+  /** Which retrieved evidence item [n] in the answer text is, and on which page of its document. */
+  evidence?: { n: number; page: number; document_id?: string | null }[];
+  /** Shown under an answer, for example that the figures are an unverified draft. */
+  notice?: string | null;
   latency_ms?: number;
   /** Set by the mock adapter so the UI can label it. */
   mock?: boolean;
@@ -165,7 +179,9 @@ export interface SettingsResponse {
 /** Everything a section needs from the backend. Implemented by http.ts and snapshot.ts. */
 export interface Api {
   health(): Promise<HealthResponse>;
-  chat(question: string): Promise<ChatResponse>;
+  /** `history` = what the customer typed earlier in THIS chat (oldest first). It lets a follow-up such as "iske bare mai btao" be understood. */
+  /** `sessionId` = the conversation id. The backend keeps the conversation under it (saved on the server), so follow-ups survive a refresh and a restart. */
+  chat(question: string, history?: ChatTurn[], sessionId?: string): Promise<ChatResponse>;
   documents(): Promise<DocumentRecord[]>;
   documentDetail(id: string): Promise<DocumentRecord>;
   documentPages(id: string): Promise<DocumentPage[]>;
