@@ -40,7 +40,7 @@ export default function DocumentPage() {
   if (!list.loading && docs.length === 0)
     return (
       <>
-        <PageHeader title="Document Explorer" />
+        <PageHeader title="Document viewer" />
         <EmptyBlock title="No documents in the library" text="Upload a PDF in the Document Library first." />
       </>
     );
@@ -55,7 +55,7 @@ export default function DocumentPage() {
   return (
     <>
       <PageHeader
-        title="Document Explorer"
+        title="Document viewer"
         subtitle="A document page by page, with its original PDF, extracted text and the figures extracted from each page."
         right={<SourceBadge source={info.source} />}
       />
@@ -69,7 +69,7 @@ export default function DocumentPage() {
         >
           {docs.map((x) => <option key={x.document_id} value={x.document_id}>{x.name} ({x.version})</option>)}
         </select>
-        <Button asChild variant="outline" size="sm"><Link to="/documents">Open Document Library</Link></Button>
+        <Button asChild variant="outline" size="sm"><Link to="/documents">Back to Document Library</Link></Button>
       </div>
       {info.loading || !d ? (
         <LoadingBlock rows={3} />

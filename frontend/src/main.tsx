@@ -3,7 +3,7 @@ import { createRoot } from "react-dom/client";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import "./index.css";
 import { ThemeProvider } from "@/lib/theme";
-import { Layout } from "@/components/Layout";
+import { DEV_PAGES, Layout } from "@/components/Layout";
 import ChatPage from "@/pages/ChatPage";
 import LibraryPage from "@/pages/LibraryPage";
 import DocumentPage from "@/pages/DocumentPage";
@@ -20,10 +20,14 @@ createRoot(document.getElementById("root")!).render(
           <Route index element={<ChatPage />} />
           <Route path="documents" element={<LibraryPage />} />
           <Route path="document" element={<DocumentPage />} />
-          <Route path="facts" element={<FactsPage />} />
-          <Route path="evaluation" element={<EvaluationPage />} />
-          <Route path="settings" element={<SettingsPage />} />
-          <Route path="*" element={<p className="text-muted">Page not found.</p>} />
+          {DEV_PAGES && (
+            <>
+              <Route path="facts" element={<FactsPage />} />
+              <Route path="evaluation" element={<EvaluationPage />} />
+              <Route path="settings" element={<SettingsPage />} />
+            </>
+          )}
+          <Route path="*" element={<p className="text-muted">Page not found. <a className="underline" href="/">Back to the chat</a></p>} />
         </Route>
       </Routes>
     </BrowserRouter>

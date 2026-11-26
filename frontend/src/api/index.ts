@@ -24,6 +24,9 @@ function build(): SourcedApi {
       try {
         return wrap(await real(...args), "api");
       } catch (e) {
+        // CHAT NEVER FALLS BACK TO THE OFFLINE KEYWORD LOOKUP (the "MOCK"): a customer question must be answered by the real backend or not at all.
+        // Only an explicit VITE_DATA_MODE=snapshot (handled above) shows mock answers. Every failure is explained in plain words.
+        if (key === "chat") throw chatFailure(e);
         // 0 = network error; 502/503/504 = dev proxy or gateway with nothing behind it.
         // A structured error (e.code, e.g. not_found / duplicate_document) is a real backend answer, never "endpoint missing".
         const missing = e instanceof ApiError && !e.code && [0, 404, 405, 502, 503, 504].includes(e.status);
@@ -36,6 +39,18 @@ function build(): SourcedApi {
 }
 
 export const api = build();
+
+/** Plain-words explanation of why a question was NOT answered. Exported for tests. */
+export function chatFailure(e: unknown): Error {
+  if (!(e instanceof ApiError)) return e instanceof Error ? e : new Error("Something went wrong. Your question was not answered.");
+  if (e.code) return e; // the backend explained itself (e.g. assistant_not_ready, invalid_question): show its message
+  if (e.status === 408) return new ApiError(408, "The assistant took too long to answer. Your question was not answered. Please try again.", "timeout");
+  if ([0, 502, 503, 504].includes(e.status))
+    return new ApiError(e.status, "The assistant backend is not reachable (or is still starting), so your question was NOT answered. No offline or mock answer is shown. Start it with: python -m fab.cli serve", "backend_unreachable");
+  if (e.status === 404 || e.status === 405)
+    return new ApiError(e.status, "The backend has no chat service (is it an old version?), so your question was NOT answered. No offline or mock answer is shown.", "no_chat_endpoint");
+  return e;
+}
 
 /** Health is special: "unreachable" is a valid answer, not an error. */
 export async function checkHealth(): Promise<Sourced<HealthResponse>> {

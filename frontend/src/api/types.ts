@@ -18,6 +18,9 @@ export interface Citation {
   document_version: string;
   page: number;
   quote?: string;
+  /** Readable place for formats without pages, e.g. "Sheet Fees, table row 2"; absent for plain PDF pages. */
+  locator?: string | null;
+  document_id?: string | null;
 }
 
 export type AnswerKind = "POLICY" | "PROCESS" | "PRODUCT_TERMS" | "ILLUSTRATE" | "HANDOFF";
@@ -40,7 +43,7 @@ export interface ChatResponse {
   /** Backend outcome: ANSWERED, NOT_STATED, NOT_COVERED, SAFETY, REFUSED, OUT_OF_SCOPE, GUARDRAIL_BLOCKED, CITATION_BLOCKED, LLM_UNAVAILABLE, FACTS_NOT_VERIFIED. */
   status?: string;
   /** Which retrieved evidence item [n] in the answer text is, and on which page of its document. */
-  evidence?: { n: number; page: number; document_id?: string | null }[];
+  evidence?: { n: number; page: number; document_id?: string | null; locator?: string | null; version?: string | null; ocr?: boolean }[];
   /** Shown under an answer, for example that the figures are an unverified draft. */
   notice?: string | null;
   latency_ms?: number;
@@ -181,7 +184,9 @@ export interface Api {
   health(): Promise<HealthResponse>;
   /** `history` = what the customer typed earlier in THIS chat (oldest first). It lets a follow-up such as "iske bare mai btao" be understood. */
   /** `sessionId` = the conversation id. The backend keeps the conversation under it (saved on the server), so follow-ups survive a refresh and a restart. */
-  chat(question: string, history?: ChatTurn[], sessionId?: string): Promise<ChatResponse>;
+  chat(question: string, history?: ChatTurn[], sessionId?: string, documentIds?: string[]): Promise<ChatResponse>;
+  /** Forget a conversation on the server (its saved memory). Best effort: a missing session is not an error. */
+  deleteSession(sessionId: string): Promise<void>;
   documents(): Promise<DocumentRecord[]>;
   documentDetail(id: string): Promise<DocumentRecord>;
   documentPages(id: string): Promise<DocumentPage[]>;

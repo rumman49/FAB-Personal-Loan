@@ -39,7 +39,7 @@ export default function SettingsPage() {
                   {health.source === "api" ? <Badge tone="ok"><CheckCircle2 className="h-3 w-3" /> Connected</Badge> : <Badge tone="bad"><XCircle className="h-3 w-3" /> Not reachable</Badge>}
                 </Row>
                 <Row k="System health">{h.status === "ok" ? <Badge tone="ok">OK</Badge> : h.status === "degraded" ? <Badge tone="warn">Degraded</Badge> : <Badge tone="bad">Down</Badge>}</Row>
-                <Row k="Local LLM (Ollama)">
+                <Row k="Answer model (Groq)">
                   {h.llm.reachable ? <Badge tone="ok">Reachable{h.llm.model ? `: ${h.llm.model}` : ""}</Badge> : <Badge tone="bad">Not reachable</Badge>}
                   {h.llm.detail && <span className="ml-2 text-muted">{h.llm.detail}</span>}
                 </Row>

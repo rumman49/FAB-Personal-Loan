@@ -49,7 +49,7 @@ describe("Appearance dialog", () => {
     expect(document.documentElement.dataset.mode).toBe("dark");
     expect(JSON.parse(localStorage.getItem("fab-assistant-theme-v1")!)).toMatchObject({ palette: "desert", mode: "dark" });
     await userEvent.click(screen.getByRole("button", { name: /Reset to default/ }));
-    expect(document.documentElement.dataset.palette).toBe("falcon");
+    expect(document.documentElement.dataset.palette).toBe("midnight");
     expect(localStorage.getItem("fab-assistant-theme-v1")).toBeNull();
   });
 });

@@ -1,0 +1,15 @@
+{
+  "status": "PENDING",
+  "note": "Texts the sponsor must supply and approve. The code never invents them. While a value is null, the assistant uses a neutral placeholder and flags it. Per-language versions (_hinglish, _hi, _ar) must also be sponsor-approved; software never translates an approved text.",
+  "lost_card_block_instruction": null,
+  "fraud_instruction": null,
+  "official_contact_for_urgent_security": null,
+  "approved_by": null,
+  "approved_on": null,
+  "lost_card_block_instruction_hinglish": null,
+  "lost_card_block_instruction_hi": null,
+  "lost_card_block_instruction_ar": null,
+  "fraud_instruction_hinglish": null,
+  "fraud_instruction_hi": null,
+  "fraud_instruction_ar": null
+}

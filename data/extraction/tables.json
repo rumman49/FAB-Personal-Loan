@@ -1,0 +1,1805 @@
+{
+ "meta": {
+  "document_id": "FAB-PL-KFS-V18-2026-11",
+  "document_version": "November 2026, Version 18",
+  "source_hash": "c1ca6cddf9d8ee77c33618391be7b6dc195e1c925e29a21ece118314926d29bb",
+  "extraction_method": "pymupdf-1.x find_tables+cell clip, product by x-position",
+  "products": [
+   {
+    "product_id": "P1",
+    "name": "Salary Transfer Loan (fresh, buyout or top-up) for UAE Nationals and expatriates"
+   },
+   {
+    "product_id": "P2",
+    "name": "Salary Transfer Loan (fresh, buyout or top-up) for UAE Nationals and expatriates - Employer not on Approved List"
+   },
+   {
+    "product_id": "P3",
+    "name": "New to Country/ Employment Loans"
+   },
+   {
+    "product_id": "P4",
+    "name": "Rental Assignment Loan"
+   },
+   {
+    "product_id": "P5",
+    "name": "Fixed Deposit Loan"
+   }
+  ],
+  "extraction_status": "UNVERIFIED",
+  "review_status": "PENDING"
+ },
+ "rows": [
+  {
+   "table_id": "T-P1",
+   "page": 1,
+   "row_y": 150,
+   "row_label": "Personal Loan",
+   "cells": [
+    {
+     "products": [
+      "P1"
+     ],
+     "text": "Salary Transfer Loan (fresh, buyout or top-up) for UAE Nationals and expatriates",
+     "bbox": [
+      157.1,
+      149.7,
+      291.9,
+      222.0
+     ]
+    },
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "Salary Transfer Loan",
+     "bbox": [
+      297.3,
+      149.7,
+      400.0,
+      160.0
+     ]
+    },
+    {
+     "products": [
+      "P3"
+     ],
+     "text": "New to Country/ Employment Loans",
+     "bbox": [
+      405.4,
+      149.7,
+      518.8,
+      222.0
+     ]
+    },
+    {
+     "products": [
+      "P4"
+     ],
+     "text": "Rental Assignment Loan",
+     "bbox": [
+      518.8,
+      149.7,
+      639.1,
+      222.0
+     ]
+    },
+    {
+     "products": [
+      "P5"
+     ],
+     "text": "Fixed Deposit Loan",
+     "bbox": [
+      639.1,
+      149.7,
+      759.6,
+      222.0
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P1",
+   "page": 1,
+   "row_y": 160,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "(fresh, buyout or top-",
+     "bbox": [
+      297.3,
+      160.0,
+      400.0,
+      169.9
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P1",
+   "page": 1,
+   "row_y": 170,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "( y p up) for UAE Nationals",
+     "bbox": [
+      297.3,
+      169.9,
+      400.0,
+      180.6
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P1",
+   "page": 1,
+   "row_y": 181,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "and expatriates -",
+     "bbox": [
+      297.3,
+      180.6,
+      400.0,
+      191.5
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P1",
+   "page": 1,
+   "row_y": 191,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "Employer not on",
+     "bbox": [
+      297.3,
+      191.5,
+      400.0,
+      201.4
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P1",
+   "page": 1,
+   "row_y": 201,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "Approved List",
+     "bbox": [
+      297.3,
+      201.4,
+      400.0,
+      211.7
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P1",
+   "page": 1,
+   "row_y": 227,
+   "row_label": "What is this loan and who is eligible?",
+   "cells": [
+    {
+     "products": [
+      "P1"
+     ],
+     "text": "Whether you’re a UAE National or expatriate, you may be eligible for a personal loan if you provide a salary transfer letter transferring your salary to us",
+     "bbox": [
+      157.1,
+      227.2,
+      291.9,
+      326.5
+     ]
+    },
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "If you are a salaried individual, you may be eligible for a personal loan even if your employer is not on FAB’s approved list of employers",
+     "bbox": [
+      291.9,
+      227.2,
+      405.4,
+      326.5
+     ]
+    },
+    {
+     "products": [
+      "P3"
+     ],
+     "text": "This is a salary transfer personal loan that can be available to you even before you are confirmed in employment to help you get settled in UAE",
+     "bbox": [
+      405.4,
+      227.2,
+      518.8,
+      326.5
+     ]
+    },
+    {
+     "products": [
+      "P4"
+     ],
+     "text": "If you own and are renting out a property managed by FAB Properties or Abu Dhabi Commercial Properties LLC (ADCP), you may be eligible to take a personal loan against your rental income",
+     "bbox": [
+      518.8,
+      227.2,
+      639.1,
+      326.5
+     ]
+    },
+    {
+     "products": [
+      "P5"
+     ],
+     "text": "Get a loan against your fixed deposits with us to cover your short-term needs without having to liquidate your investment",
+     "bbox": [
+      639.1,
+      227.2,
+      759.6,
+      326.5
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P1",
+   "page": 1,
+   "row_y": 326,
+   "row_label": "Interest rate",
+   "cells": [
+    {
+     "products": [
+      "P1"
+     ],
+     "text": "UAE Nationals • Fixed interest rates starting from 5.40% • Variable rates starting from 5.95% Expatriates • Fixed interest rates starting from 5.74% • Variable rates starting from 6.95%",
+     "bbox": [
+      157.1,
+      326.5,
+      291.9,
+      449.5
+     ]
+    },
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "UAE Nationals • Fixed interest rates starting from 8.99% Expatriates • Fixed interest rates starting from 11.99%",
+     "bbox": [
+      291.9,
+      326.5,
+      405.4,
+      449.5
+     ]
+    },
+    {
+     "products": [
+      "P3"
+     ],
+     "text": "Fixed interest rate of 12.75%",
+     "bbox": [
+      405.4,
+      326.5,
+      518.8,
+      449.5
+     ]
+    },
+    {
+     "products": [
+      "P4"
+     ],
+     "text": "Variable Base Rate + 2% if property is mortgage free Base Rate + 3% if property is mortgaged to another bank",
+     "bbox": [
+      518.8,
+      326.5,
+      639.1,
+      449.5
+     ]
+    },
+    {
+     "products": [
+      "P5"
+     ],
+     "text": "Fixed interest rates starting from 4.74%",
+     "bbox": [
+      639.1,
+      326.5,
+      759.6,
+      449.5
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P1",
+   "page": 1,
+   "row_y": 449,
+   "row_label": "Interest rate types",
+   "cells": [
+    {
+     "products": [
+      "P1"
+     ],
+     "text": "Fixed and variable interest rates options. Variable rates are linked to Personal Loan Base Rate (PBR)*",
+     "bbox": [
+      157.1,
+      449.5,
+      291.9,
+      522.1
+     ]
+    },
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "Fixed interest rates only",
+     "bbox": [
+      291.9,
+      449.5,
+      405.4,
+      522.1
+     ]
+    },
+    {
+     "products": [
+      "P3"
+     ],
+     "text": "Fixed interest rates only",
+     "bbox": [
+      405.4,
+      449.5,
+      518.8,
+      522.1
+     ]
+    },
+    {
+     "products": [
+      "P4"
+     ],
+     "text": "Variable interest rates only Variable rates are linked to Base Rate (BR)",
+     "bbox": [
+      518.8,
+      449.5,
+      639.1,
+      522.1
+     ]
+    },
+    {
+     "products": [
+      "P5"
+     ],
+     "text": "Fixed interest rates only",
+     "bbox": [
+      639.1,
+      449.5,
+      759.6,
+      522.1
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P2",
+   "page": 2,
+   "row_y": 81,
+   "row_label": "Personal Loan",
+   "cells": [
+    {
+     "products": [
+      "P1"
+     ],
+     "text": "Salary Transfer Loan (fresh, buyout or top-up) for UAE Nationals and expatriates",
+     "bbox": [
+      157.1,
+      80.9,
+      291.9,
+      153.3
+     ]
+    },
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "Salary Transfer Loan",
+     "bbox": [
+      297.3,
+      80.9,
+      400.0,
+      91.2
+     ]
+    },
+    {
+     "products": [
+      "P3"
+     ],
+     "text": "New to Country/ Employment Loans",
+     "bbox": [
+      405.4,
+      80.9,
+      518.8,
+      153.3
+     ]
+    },
+    {
+     "products": [
+      "P4"
+     ],
+     "text": "Rental Assignment Loan",
+     "bbox": [
+      518.8,
+      80.9,
+      639.1,
+      153.3
+     ]
+    },
+    {
+     "products": [
+      "P5"
+     ],
+     "text": "Fixed Deposit Loan",
+     "bbox": [
+      639.1,
+      80.9,
+      759.6,
+      153.3
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P2",
+   "page": 2,
+   "row_y": 91,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "(fresh, buyout or top-",
+     "bbox": [
+      297.3,
+      91.2,
+      400.0,
+      101.1
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P2",
+   "page": 2,
+   "row_y": 101,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "( y p up) for UAE Nationals",
+     "bbox": [
+      297.3,
+      101.1,
+      400.0,
+      111.9
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P2",
+   "page": 2,
+   "row_y": 112,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "and expatriates -",
+     "bbox": [
+      297.3,
+      111.9,
+      400.0,
+      122.7
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P2",
+   "page": 2,
+   "row_y": 123,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "Employer not on",
+     "bbox": [
+      297.3,
+      122.7,
+      400.0,
+      132.6
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P2",
+   "page": 2,
+   "row_y": 133,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "Approved List",
+     "bbox": [
+      297.3,
+      132.6,
+      400.0,
+      142.9
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P2",
+   "page": 2,
+   "row_y": 158,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P1"
+     ],
+     "text": "*Please see further below for details on the applicable Personal Loan Base Rate",
+     "bbox": [
+      157.1,
+      158.4,
+      291.9,
+      196.7
+     ]
+    },
+    {
+     "products": [
+      "P4"
+     ],
+     "text": "*Please see further below for details on the applicable Base Rate",
+     "bbox": [
+      518.8,
+      158.4,
+      639.1,
+      196.7
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P2",
+   "page": 2,
+   "row_y": 197,
+   "row_label": "Maximum loan amount",
+   "cells": [
+    {
+     "products": [
+      "P1"
+     ],
+     "text": "Up to AED 5 million for UAE Nationals and AED 2 million for expatriates",
+     "bbox": [
+      157.1,
+      196.7,
+      291.9,
+      244.5
+     ]
+    },
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "Up to AED 500,000 for UAE Nationals and expatriates",
+     "bbox": [
+      291.9,
+      196.7,
+      405.4,
+      244.5
+     ]
+    },
+    {
+     "products": [
+      "P3"
+     ],
+     "text": "Up to AED 600,000 for UAE Nationals and expatriates",
+     "bbox": [
+      405.4,
+      196.7,
+      518.8,
+      244.5
+     ]
+    },
+    {
+     "products": [
+      "P4"
+     ],
+     "text": "Up to AED 2 million for UAE Nationals",
+     "bbox": [
+      518.8,
+      196.7,
+      639.1,
+      244.5
+     ]
+    },
+    {
+     "products": [
+      "P5"
+     ],
+     "text": "Up to AED 5 million or 95% of the fixed deposit amount (whichever is lower) for UAE Nationals and expatriates",
+     "bbox": [
+      639.1,
+      196.7,
+      759.6,
+      244.5
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P2",
+   "page": 2,
+   "row_y": 244,
+   "row_label": "First instalment grace period",
+   "cells": [
+    {
+     "products": [
+      "P1"
+     ],
+     "text": "Up to 365 days grace period before the first instalment for UAE Nationals & 120 days for expatriates",
+     "bbox": [
+      157.1,
+      244.5,
+      291.9,
+      291.8
+     ]
+    },
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "Up to 45 days grace period before the first instalment for both UAE Nationals and expatriates",
+     "bbox": [
+      291.9,
+      244.5,
+      405.4,
+      291.8
+     ]
+    },
+    {
+     "products": [
+      "P3"
+     ],
+     "text": "Up to 150 days grace period before the first instalment for UAE Nationals & 90 days for expatriates",
+     "bbox": [
+      405.4,
+      244.5,
+      518.8,
+      291.8
+     ]
+    },
+    {
+     "products": [
+      "P4"
+     ],
+     "text": "Up to 90 days grace period before the first instalment for UAE Nationals & 90 days for expatriates",
+     "bbox": [
+      518.8,
+      244.5,
+      639.1,
+      291.8
+     ]
+    },
+    {
+     "products": [
+      "P5"
+     ],
+     "text": "Up to 45 days grace period before the first instalment for both UAE Nationals and expatriates",
+     "bbox": [
+      639.1,
+      244.5,
+      759.6,
+      291.8
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P2",
+   "page": 2,
+   "row_y": 292,
+   "row_label": "Insurance",
+   "cells": [
+    {
+     "products": [
+      "P1",
+      "P2",
+      "P3",
+      "P4"
+     ],
+     "text": "Comprehensive personal life insurance coverage (mandatory) The Bank will provide you with an option to choose from 3 insurance providers approved by the Bank and you may choose one as your preferred insurance provider. The charges will be as stipulated in the fees and charges section of this document. The Credit Life Policy Terms & Conditions can be accessed at https://www.bankfab.com/-/media/fab-uds/personal/terms-and-conditions- consolidated/personal-loans-insurance-terms-and-conditions/personal-loan-summary-insurance.pdf?view=1 Life insurance premium is due monthly on the loan instalment due date, starting from the month of loan disbursal, irrespective of month when the first loan instalment is due and will be charged for the entire month, regardless of loan disbursal date. Life insurance monthly premium amount remains due even in case of deferral of the payment of monthly loan instalments. Failure to pay the monthly life insurance premium will impact your credit history with FAB and Al Etihad Credit Bureau",
+     "bbox": [
+      157.1,
+      291.8,
+      639.1,
+      397.5
+     ]
+    },
+    {
+     "products": [
+      "P5"
+     ],
+     "text": "Not applicable",
+     "bbox": [
+      639.1,
+      291.8,
+      759.6,
+      397.5
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P2",
+   "page": 2,
+   "row_y": 398,
+   "row_label": "Salary transfer to FAB",
+   "cells": [
+    {
+     "products": [
+      "P1"
+     ],
+     "text": "Required",
+     "bbox": [
+      157.1,
+      397.5,
+      291.9,
+      419.7
+     ]
+    },
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "Required",
+     "bbox": [
+      291.9,
+      397.5,
+      405.4,
+      419.7
+     ]
+    },
+    {
+     "products": [
+      "P3"
+     ],
+     "text": "Required",
+     "bbox": [
+      405.4,
+      397.5,
+      518.8,
+      419.7
+     ]
+    },
+    {
+     "products": [
+      "P4"
+     ],
+     "text": "Required",
+     "bbox": [
+      518.8,
+      397.5,
+      639.1,
+      419.7
+     ]
+    },
+    {
+     "products": [
+      "P5"
+     ],
+     "text": "Not required",
+     "bbox": [
+      639.1,
+      397.5,
+      759.6,
+      419.7
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P2",
+   "page": 2,
+   "row_y": 420,
+   "row_label": "Employer listed with FAB",
+   "cells": [
+    {
+     "products": [
+      "P1"
+     ],
+     "text": "Required",
+     "bbox": [
+      157.1,
+      419.7,
+      291.9,
+      441.9
+     ]
+    },
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "Not required",
+     "bbox": [
+      291.9,
+      419.7,
+      405.4,
+      441.9
+     ]
+    },
+    {
+     "products": [
+      "P3"
+     ],
+     "text": "Required",
+     "bbox": [
+      405.4,
+      419.7,
+      518.8,
+      441.9
+     ]
+    },
+    {
+     "products": [
+      "P4"
+     ],
+     "text": "Required",
+     "bbox": [
+      518.8,
+      419.7,
+      639.1,
+      441.9
+     ]
+    },
+    {
+     "products": [
+      "P5"
+     ],
+     "text": "Not required",
+     "bbox": [
+      639.1,
+      419.7,
+      759.6,
+      441.9
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P2",
+   "page": 2,
+   "row_y": 442,
+   "row_label": "Collateral requirements",
+   "cells": [
+    {
+     "products": [
+      "P1"
+     ],
+     "text": "Not required",
+     "bbox": [
+      157.1,
+      441.9,
+      291.9,
+      480.0
+     ]
+    },
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "Not required",
+     "bbox": [
+      291.9,
+      441.9,
+      405.4,
+      480.0
+     ]
+    },
+    {
+     "products": [
+      "P3"
+     ],
+     "text": "Not required",
+     "bbox": [
+      405.4,
+      441.9,
+      518.8,
+      480.0
+     ]
+    },
+    {
+     "products": [
+      "P4"
+     ],
+     "text": "Required. Assignment of rental income (from FAB Properties or ADCP)",
+     "bbox": [
+      518.8,
+      441.9,
+      639.1,
+      480.0
+     ]
+    },
+    {
+     "products": [
+      "P5"
+     ],
+     "text": "Required. Fixed deposit with FAB which will be under lien until the loan is settled",
+     "bbox": [
+      639.1,
+      441.9,
+      759.6,
+      480.0
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P2",
+   "page": 2,
+   "row_y": 480,
+   "row_label": "Loan period",
+   "cells": [
+    {
+     "products": [
+      "P1"
+     ],
+     "text": "Minimum: 6 months (12 months if it is an introductory variable rate loan) Maximum: 48 months",
+     "bbox": [
+      157.1,
+      480.0,
+      291.9,
+      522.3
+     ]
+    },
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "Minimum: 6 months Maximum: 48 months",
+     "bbox": [
+      291.9,
+      480.0,
+      405.4,
+      522.3
+     ]
+    },
+    {
+     "products": [
+      "P3"
+     ],
+     "text": "Minimum: 6 months Maximum: 48 months",
+     "bbox": [
+      405.4,
+      480.0,
+      518.8,
+      522.3
+     ]
+    },
+    {
+     "products": [
+      "P4"
+     ],
+     "text": "Minimum: 6 months Maximum: 48 months",
+     "bbox": [
+      518.8,
+      480.0,
+      639.1,
+      522.3
+     ]
+    },
+    {
+     "products": [
+      "P5"
+     ],
+     "text": "Minimum: 6 months Maximum: 48 months",
+     "bbox": [
+      639.1,
+      480.0,
+      759.6,
+      522.3
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 81,
+   "row_label": "Personal Loan",
+   "cells": [
+    {
+     "products": [
+      "P1"
+     ],
+     "text": "Salary Transfer Loan (fresh, buyout or top-up) for UAE Nationals and expatriates",
+     "bbox": [
+      157.1,
+      80.9,
+      291.9,
+      153.3
+     ]
+    },
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "Salary Transfer Loan",
+     "bbox": [
+      297.3,
+      80.9,
+      400.0,
+      91.2
+     ]
+    },
+    {
+     "products": [
+      "P3"
+     ],
+     "text": "New to Country/ Employment Loans",
+     "bbox": [
+      405.4,
+      80.9,
+      518.8,
+      153.3
+     ]
+    },
+    {
+     "products": [
+      "P4"
+     ],
+     "text": "Rental Assignment Loan",
+     "bbox": [
+      518.8,
+      80.9,
+      639.1,
+      153.3
+     ]
+    },
+    {
+     "products": [
+      "P5"
+     ],
+     "text": "Fixed Deposit Loan",
+     "bbox": [
+      639.1,
+      80.9,
+      759.9,
+      153.3
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 91,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "(fresh, buyout or top-",
+     "bbox": [
+      297.3,
+      91.2,
+      400.0,
+      101.1
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 101,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "( y p up) for UAE Nationals",
+     "bbox": [
+      297.3,
+      101.1,
+      400.0,
+      111.9
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 112,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "and expatriates -",
+     "bbox": [
+      297.3,
+      111.9,
+      400.0,
+      122.7
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 123,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "Employer not on",
+     "bbox": [
+      297.3,
+      122.7,
+      400.0,
+      132.6
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 133,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "Approved List",
+     "bbox": [
+      297.3,
+      132.6,
+      400.0,
+      142.9
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 158,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P1"
+     ],
+     "text": "(60 months for UAE Nationals employed with the Ministry of Defense)",
+     "bbox": [
+      157.1,
+      158.4,
+      291.9,
+      211.4
+     ]
+    },
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "(60 months for UAE Nationals employed with the Ministry of Defense)",
+     "bbox": [
+      291.9,
+      158.4,
+      405.4,
+      211.4
+     ]
+    },
+    {
+     "products": [
+      "P3"
+     ],
+     "text": "(60 months for UAE Nationals employed with the Ministry of Defense)",
+     "bbox": [
+      405.4,
+      158.4,
+      518.8,
+      211.4
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 211,
+   "row_label": "Eligibility",
+   "cells": [
+    {
+     "products": [
+      "P1"
+     ],
+     "text": "Minimum salary requirement is AE D 7,000 Minimum length of service with current employer is 6 months or confirmed in employment",
+     "bbox": [
+      157.1,
+      211.4,
+      291.9,
+      278.0
+     ]
+    },
+    {
+     "products": [
+      "P2"
+     ],
+     "text": "Minimum salary requirement is AED 10,000 with 9 months employment tenure in current organization",
+     "bbox": [
+      291.9,
+      211.4,
+      405.4,
+      278.0
+     ]
+    },
+    {
+     "products": [
+      "P3"
+     ],
+     "text": "Minimum salary requirement is AED 10,000 No minimum length of service criteria but the employment visa must be issued or under process",
+     "bbox": [
+      405.4,
+      211.4,
+      518.8,
+      278.0
+     ]
+    },
+    {
+     "products": [
+      "P4"
+     ],
+     "text": "Applicable only to banking customers (UAE Nationals)",
+     "bbox": [
+      518.8,
+      211.4,
+      639.1,
+      278.0
+     ]
+    },
+    {
+     "products": [
+      "P5"
+     ],
+     "text": "Not applicable",
+     "bbox": [
+      639.1,
+      211.4,
+      759.9,
+      278.0
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 284,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "text": "Interest rates",
+     "bbox": [
+      27.5,
+      283.9,
+      759.9,
+      299.8
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 312,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "text": "Type of interest rates",
+     "bbox": [
+      27.5,
+      312.3,
+      759.9,
+      322.6
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 333,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "text": "Fixed: The interest rate on the loan will remain fixed through the entire tenor of the loan",
+     "bbox": [
+      27.5,
+      332.9,
+      759.9,
+      343.3
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 354,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "text": "Variable: The interest rate on the loan could drop or rise in line with the changes in the variable rate applicable on your loan, and subject to a minimum interest rate as defined by the",
+     "bbox": [
+      27.5,
+      353.6,
+      759.9,
+      364.0
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 364,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "text": "Bank. The applicable variable rate is either the base rate (Base Rate) or personal loan base rate (Personal Loan Base Rate)",
+     "bbox": [
+      27.5,
+      364.0,
+      759.9,
+      374.4
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 385,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "text": "Variable rate loans are linked to the Bank’s internal base rates. The latest base rates are provided on the Bank’s website https://www.bankfab.com/en-ae/personal/loans/current-",
+     "bbox": [
+      27.5,
+      384.7,
+      759.9,
+      394.8
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 395,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "text": "p p p variable-rates",
+     "bbox": [
+      27.5,
+      394.8,
+      759.9,
+      406.1
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 406,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "text": "Interest calculation method",
+     "bbox": [
+      27.5,
+      406.1,
+      759.9,
+      418.0
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 418,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "text": "Reducing balance method: Interest on your personal loan is calculated on the remaining loan balance on a monthly basis, i.e. the reducing balance method, in line with Central Bank of",
+     "bbox": [
+      27.5,
+      418.0,
+      759.9,
+      428.3
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 428,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "text": "the UAE guidelines",
+     "bbox": [
+      27.5,
+      428.3,
+      759.9,
+      439.9
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 440,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "text": "Interest rate on your loan",
+     "bbox": [
+      27.5,
+      439.9,
+      759.9,
+      451.4
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 451,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "text": "The interest rate will depend upon your income, employment status, type of loan, credit score, etc. It also depends on a credit and affordability assessment, conducted by us, of your",
+     "bbox": [
+      27.5,
+      451.4,
+      759.9,
+      461.7
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 462,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "text": "individual circumstances and may differ from the advertised representative interest rate. Depending on the interest rate options described in the above table, you can opt between a",
+     "bbox": [
+      27.5,
+      461.7,
+      759.9,
+      472.1
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P3",
+   "page": 3,
+   "row_y": 472,
+   "row_label": "",
+   "cells": [
+    {
+     "products": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "text": "fixed rate or variable rate, as per your preference",
+     "bbox": [
+      27.5,
+      472.1,
+      759.9,
+      482.5
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P5",
+   "page": 5,
+   "row_y": 138,
+   "row_label": "Processing fee .",
+   "cells": [
+    {
+     "products": [
+      "ALL"
+     ],
+     "text": "1.05% of the principal loan amount (one time payment) Subject to a minimum of AED 525 and maximum of AED 2,625",
+     "bbox": [
+      193.6,
+      138.0,
+      765.1,
+      180.9
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P5",
+   "page": 5,
+   "row_y": 181,
+   "row_label": "Instalment late payment fee",
+   "cells": [
+    {
+     "products": [
+      "ALL"
+     ],
+     "text": "2.10% of the principal balance amount Subject to a minimum of AED 52.5 and maximum of AED 210",
+     "bbox": [
+      193.6,
+      180.9,
+      765.1,
+      225.1
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P5",
+   "page": 5,
+   "row_y": 225,
+   "row_label": "Early settlement fee",
+   "cells": [
+    {
+     "products": [
+      "ALL"
+     ],
+     "text": "1.05% of the principal balance amount Subject to a maximum of AED 10,500",
+     "bbox": [
+      193.6,
+      225.1,
+      765.1,
+      267.7
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P5",
+   "page": 5,
+   "row_y": 268,
+   "row_label": "Life insurance fee (paid to the insurance provider)",
+   "cells": [
+    {
+     "products": [
+      "ALL"
+     ],
+     "text": "If charged upfront: 1% - 1.50% of approved loan amount If charged on a monthly basis: 0.0169%-0.0199% per month on the total outstanding balance or as agreed in the Personal Loan contract Note: Not applicable to a loan against fixed deposits",
+     "bbox": [
+      193.6,
+      267.7,
+      765.1,
+      309.7
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P5",
+   "page": 5,
+   "row_y": 310,
+   "row_label": "Instalment deferral fee",
+   "cells": [
+    {
+     "products": [
+      "ALL"
+     ],
+     "text": "AED 105 per deferment",
+     "bbox": [
+      193.6,
+      309.7,
+      765.1,
+      343.0
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P5",
+   "page": 5,
+   "row_y": 343,
+   "row_label": "Loan rescheduling fee",
+   "cells": [
+    {
+     "products": [
+      "ALL"
+     ],
+     "text": "AED 262.5",
+     "bbox": [
+      193.6,
+      343.0,
+      765.1,
+      376.4
+     ]
+    }
+   ]
+  },
+  {
+   "table_id": "T-P5",
+   "page": 5,
+   "row_y": 376,
+   "row_label": "Loan cancellation fee",
+   "cells": [
+    {
+     "products": [
+      "ALL"
+     ],
+     "text": "AED 105 Note: This fee is only applicable for loan cancellations made following completion of the cooling off period of 5 business days and before loan disbursment",
+     "bbox": [
+      193.6,
+      376.4,
+      765.1,
+      418.8
+     ]
+    }
+   ]
+  }
+ ]
+}

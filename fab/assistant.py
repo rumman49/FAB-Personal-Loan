@@ -158,6 +158,10 @@ class Assistant:
             if self.library is None:
                 raise LibraryError("library_unavailable", "The document library is not available.", 503)
             docs = [self.library.get(i) for i in ids]                  # 404 for an unknown id
+            if (version or effective_on) and self.settings.doc_retriever != "rag":
+                # The default dense retriever has no metadata filters. Ignoring the request would silently mix versions, so it is refused instead.
+                raise LibraryError("filter_needs_rag_retriever", "Version and date filtering is only available with the retrieval v2 retriever (set FAB_DOC_RETRIEVER=rag). "
+                                   "Without it the filter would be ignored and versions could be mixed, so the question was not answered.", 400)
             if self.settings.doc_retriever == "rag":                    # retrieval v2: dense + BM25 + RRF + parents + filters (+ rerank, corrective)
                 from .rag.library import LibraryRagRetriever
                 retriever = LibraryRagRetriever(self.library, ids, self.reranker_obj(), self.rag_config(), version=version, effective_on=effective_on)

@@ -146,11 +146,18 @@ function upload(file: File, meta: UploadMeta | undefined, onProgress?: (f: numbe
 /** Real backend. */
 export const httpApi: Api = {
   health: () => request("/api/health", undefined, 3000),
-  chat: (question, history, sessionId) =>
+  chat: (question, history, sessionId, documentIds) =>
     request("/api/chat", {
       method: "POST",
-      body: JSON.stringify({ question, ...(history && history.length ? { history } : {}), ...(sessionId ? { session_id: sessionId } : {}) }),
+      body: JSON.stringify({ question, ...(history && history.length ? { history } : {}), ...(sessionId ? { session_id: sessionId } : {}), ...(documentIds && documentIds.length ? { document_ids: documentIds } : {}) }),
     }),
+  async deleteSession(sessionId) {
+    try {
+      await request(`/api/sessions/${encodeURIComponent(sessionId)}`, { method: "DELETE" }, 10_000);
+    } catch (e) {
+      if (!(e instanceof ApiError) || ![0, 404, 405, 502, 503, 504].includes(e.status)) throw e;     // nothing saved there, or no such service: fine
+    }
+  },
   async documents() {
     const body = await request<{ documents: Raw[] }>("/api/documents");
     if (!Array.isArray(body?.documents)) throw new ApiError(404, "Unexpected /api/documents reply");

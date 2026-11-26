@@ -295,7 +295,7 @@ function DetailsDialog({ doc, onClose, onChanged, onDelete }: { doc: DocumentRec
           {msg && <p className={cn("mt-3 text-sm", msg.ok ? "text-ok" : "text-bad")} role={msg.ok ? "status" : "alert"}>{msg.text}</p>}
           <div className="mt-5 flex flex-wrap justify-end gap-2">
             <Button variant="outline" onClick={() => void reprocess()} disabled={busy || doc.reprocessable === false} title={doc.reprocessable === false ? "Not available for this document" : undefined}>{busy ? <Spinner /> : <RefreshCw className="h-4 w-4" />} Reprocess</Button>
-            <Button asChild variant="outline"><Link to={explorerLink(doc)}>Open in Explorer</Link></Button>
+            <Button asChild variant="outline"><Link to={explorerLink(doc)}>View pages</Link></Button>
             <Button variant="outline" className="text-bad" onClick={() => onDelete(doc)} disabled={doc.deletable === false} title={doc.deletable === false ? "Built-in or still processing" : undefined}><Trash2 className="h-4 w-4" /> Delete</Button>
           </div>
         </DialogContent>

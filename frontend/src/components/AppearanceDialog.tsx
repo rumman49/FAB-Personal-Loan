@@ -3,6 +3,7 @@ import { Check, Monitor, Moon, Palette, RotateCcw, Sun } from "lucide-react";
 import { Button, Dialog, DialogContent, DialogDescription, DialogTitle, DialogTrigger } from "@/components/ui/primitives";
 import { cn } from "@/lib/utils";
 import { PALETTES, useTheme, type ThemeSettings } from "@/lib/theme";
+import { setDebug, useDebug } from "@/lib/debug";
 
 function Group({ legend, children }: { legend: string; children: ReactNode }) {
   return (
@@ -48,6 +49,7 @@ function Segmented<K extends keyof ThemeSettings>({ field, options }: { field: K
 
 export function AppearanceDialog() {
   const { theme, update, reset } = useTheme();
+  const debug = useDebug();
   return (
     <Dialog>
       <DialogTrigger asChild>
@@ -100,6 +102,16 @@ export function AppearanceDialog() {
         </Group>
         <Group legend="Heading font">
           <Segmented field="headingFont" options={[{ value: "classic", label: "Classic serif" }, { value: "modern", label: "Modern sans" }]} />
+        </Group>
+
+        <Group legend="Developer">
+          <label className="flex cursor-pointer items-start gap-3 text-sm text-ink">
+            <input type="checkbox" role="switch" checked={debug} onChange={(e) => setDebug(e.target.checked)} className="mt-1 h-4 w-4 accent-[var(--accent)]" />
+            <span>
+              Show technical details under answers
+              <span className="block text-xs text-muted">Status codes, timings and the evidence map. Off for normal users.</span>
+            </span>
+          </label>
         </Group>
 
         <div className="mt-6 flex justify-end">

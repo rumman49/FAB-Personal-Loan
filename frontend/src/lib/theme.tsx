@@ -1,6 +1,8 @@
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 
 export const PALETTES = [
+  { id: "midnight", name: "FAB Midnight", note: "Deep navy, sky blue and gold (default)", swatch: ["#070d18", "#1f66a3", "#d4a64a"] },
+  { id: "violet", name: "Studio Violet", note: "The Legal RAG Ver4 plum and violet", swatch: ["#0e0d13", "#7c3aed", "#c084fc"] },
   { id: "falcon", name: "Falcon", note: "Deep teal and brass", swatch: ["#0a3039", "#0f5560", "#c9962b"] },
   { id: "navy", name: "Classic Navy", note: "Traditional banking blue", swatch: ["#0b2a4a", "#1b4d80", "#c9a24a"] },
   { id: "desert", name: "Desert", note: "Terracotta and sand", swatch: ["#2e1c14", "#9a3f1d", "#d9a441"] },
@@ -23,7 +25,7 @@ export interface ThemeSettings {
   headingFont: HeadingFont;
 }
 
-export const DEFAULT_THEME: ThemeSettings = { palette: "falcon", mode: "system", density: "comfortable", corners: "soft", headingFont: "classic" };
+export const DEFAULT_THEME: ThemeSettings = { palette: "midnight", mode: "dark", density: "comfortable", corners: "soft", headingFont: "modern" };
 
 const STORAGE_KEY = "fab-assistant-theme-v1";
 

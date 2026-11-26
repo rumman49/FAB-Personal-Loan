@@ -223,6 +223,7 @@ export const snapshotApi: Api = {
   async health(): Promise<HealthResponse> {
     return { status: "down", llm: { reachable: false, detail: "Backend not connected (snapshot mode)" }, index: { built: false } };
   },
+  async deleteSession() {},
   async chat(question) {
     const [facts, pages] = await Promise.all([load<Fact[]>("facts.json"), load<{ meta: Raw }>("pages.json")]);
     return mockChat(question, facts, pages.meta.document_version);
