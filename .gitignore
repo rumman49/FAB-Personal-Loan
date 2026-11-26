@@ -48,3 +48,9 @@ data/library/
 
 # Saved conversations (session memory) are never committed
 data/sessions/
+
+# Scraped / downloaded FAB material and generated benchmark output (regenerable; licence check pending)
+data/scraped_pdfs/
+data/scraped_loans/
+data/eval/
+data/results/
